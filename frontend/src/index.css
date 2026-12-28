@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #F7F4EC;
+  color: #101B33;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #DDD6C6;
+  border-radius: 2px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  background-color: white;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #D89B3C;
+}
+
+::selection {
+  background-color: #D89B3C;
+  color: #101B33;
+}
+
+:focus-visible {
+  outline: 2px solid #D89B3C;
+  outline-offset: 2px;
+}

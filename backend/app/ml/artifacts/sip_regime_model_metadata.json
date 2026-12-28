@@ -1,0 +1,49 @@
+{
+  "model_name": "RandomForestClassifier",
+  "feature_columns": [
+    "dma200_dist_pct",
+    "dma50_dist_pct",
+    "rsi_14",
+    "vol_21d_annualized_pct",
+    "drawdown_from_52w_high_pct"
+  ],
+  "regime_classes": [
+    "Overvalued",
+    "Fair",
+    "Undervalued"
+  ],
+  "regime_to_equity_multiplier": {
+    "Undervalued": 1.35,
+    "Fair": 1.0,
+    "Overvalued": 0.6
+  },
+  "label_thresholds_pct_6m_forward_return": {
+    "low_pct": 3.0,
+    "high_pct": 13.0
+  },
+  "holdout_macro_f1": 0.352,
+  "feature_importance": {
+    "dma200_dist_pct": 0.2506,
+    "dma50_dist_pct": 0.1286,
+    "rsi_14": 0.0538,
+    "vol_21d_annualized_pct": 0.3377,
+    "drawdown_from_52w_high_pct": 0.2293
+  },
+  "trained_on_rows": 4305,
+  "train_period": [
+    "2008-09-19",
+    "2022-10-17"
+  ],
+  "test_period": [
+    "2022-10-18",
+    "2026-04-16"
+  ],
+  "backtest": {
+    "months": 43,
+    "period_start": "2022-10-31",
+    "period_end": "2026-04-16",
+    "total_invested": 430000.0,
+    "static_corpus": 478569.56,
+    "dynamic_corpus": 483897.58
+  }
+}
